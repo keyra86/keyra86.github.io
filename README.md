@@ -5,7 +5,7 @@
 
 <p align="center">
   <img src="frame-animated.gif" alt="Animated Frame" width="220" style="position: absolute;">
-  <img src="keyralebaran3.webp" alt="Keyra Aisyah Arafat" width="180" style="border-radius:50%;position: relative;z-index:1;box-shadow:0 0 25px #fbb8e0;">
+  <img src="keyralebaran4.jpg" alt="Keyra Aisyah Arafat" width="180" style="border-radius:50%;position: relative;z-index:1;box-shadow:0 0 25px #fbb8e0;">
 </p>
 
 ---
