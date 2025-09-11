@@ -1,25 +1,36 @@
 <!-- 🌸 Keyra's Magical Page README -->
 
 # 🌌💖 Welcome to Keyra's Magical Page 💖🌌
-> *Welcome my lovely friends! 💝 Welcome to my profile & personal page ✨*  
+> *Hello my lovely friends! 💝 Welcome to my profile & personal magical page ✨*
 
 <p align="center">
-  <img src="keyra.5B.webp" alt="Keyra Aisyah Arafat" width="180" style="border-radius:50%;box-shadow:0 0 25px #fbb8e0;">
+  <img src="frame-animated.gif" alt="Animated Frame" width="220" style="position: absolute;">
+  <img src="keyralebaran3.webp" alt="Keyra Aisyah Arafat" width="180" style="border-radius:50%;position: relative;z-index:1;box-shadow:0 0 25px #fbb8e0;">
 </p>
 
 ---
 
 ## 🌟 About This Repo
-This repository contains the **source code** of my magical personal website, hosted at:  
+This repository contains the **source code** for my magical personal website, hosted at:  
 👉 [https://keyra86.github.io](https://keyra86.github.io)  
 
-✨ The website includes:  
+✨ Website includes:  
 - 🦋 Flying butterflies animation  
 - 💖 Falling hearts  
-- 🌌 Galaxy gradient background with my favorite colors *(Pink Soft, Fresh Freesia, Blueberry Bushel)*  
+- 🌌 Galaxy gradient background *(Pink Soft, Fresh Freesia, Blueberry Bushel)*  
 - 💝 Scrolling welcome text  
-- 🎶 Embedded music (IVE – *I AM*)  
+- 🎶 Embedded music: IVE – *I AM*  
 - ✨ Sparkling decorations  
+
+---
+
+## 📸 My Magical Template Photo
+<p align="center">
+  <img src="keyra.5B.webp" alt="Keyra Template Photo" width="300" style="border-radius:20px;box-shadow:0 0 20px #ffb6c1;">
+</p>
+
+💡 *This is my profile photo template (`keyra.5B.webp`) with magical animated frame (`frame-animated.gif`).  
+It represents my vibes: elegant, soft, colorful, and full of energy!* 🌸  
 
 ---
 
@@ -62,5 +73,6 @@ This repository contains the **source code** of my magical personal website, hos
 
 ## ✨ Extra
 💌 *Thank you for visiting my magical repo!*  
-🌸 Don’t forget to check out the live page here:  
+🌸 Check out the live page here:  
 👉 **[Visit my Magical Page](https://keyra86.github.io)**  
+
