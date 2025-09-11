@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Keyra's Magical Page ✨</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🦋</text></svg>">
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      overflow: hidden;
+      background: linear-gradient(135deg, #4B0082, #DA70D6, #FFC0CB);
+      font-family: 'Poppins', sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    /* Welcome text berjalan */
+    .welcome {
+      position: absolute;
+      top: 20px;
+      width: 100%;
+      overflow: hidden;
+      white-space: nowrap;
+      animation: scroll 12s linear infinite;
+      font-size: 2em;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+    }
+    @keyframes scroll {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* Heart jatuh */
+    .heart {
+      position: absolute;
+      top: -10px;
+      color: pink;
+      animation: fall linear infinite;
+      font-size: 24px;
+      text-shadow: 0 0 6px rgba(255, 192, 203, 0.8);
+    }
+    @keyframes fall {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(110vh); opacity: 0; }
+    }
+
+    /* Butterfly terbang */
+    .butterfly {
+      position: absolute;
+      font-size: 28px;
+      animation: fly 10s linear infinite;
+      text-shadow: 0 0 6px rgba(173, 216, 230, 0.8);
+    }
+    @keyframes fly {
+      0% { transform: translateX(-10%) translateY(0); }
+      50% { transform: translateX(50vw) translateY(-40vh); }
+      100% { transform: translateX(110%) translateY(0); }
+    }
+
+    /* Sparkle bintang berkedip */
+    .sparkle {
+      position: absolute;
+      color: #fffacd;
+      font-size: 14px;
+      animation: twinkle 2s infinite alternate;
+    }
+    @keyframes twinkle {
+      from { opacity: 0.2; transform: scale(0.8); }
+      to { opacity: 1; transform: scale(1.2); }
+    }
+
+    /* Container YouTube */
+    .music {
+      position: absolute;
+      bottom: 20px;
+      width: 100%;
+    }
+    iframe {
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(255, 182, 193, 0.6);
+    }
+  </style>
+</head>
+<body>
+  <!-- Welcome text -->
+  <div class="welcome">💝 Welcome My Lovely Friends 💝</div>
+
+  <!-- Butterflies -->
+  <div class="butterfly" style="top:50%; left:-5%;">🦋</div>
+  <div class="butterfly" style="top:70%; left:-10%; animation-delay:3s;">🦋</div>
+
+  <!-- Hearts jatuh -->
+  <div class="heart" style="left:20%; animation-duration:6s;">💖</div>
+  <div class="heart" style="left:40%; animation-duration:8s;">💖</div>
+  <div class="heart" style="left:70%; animation-duration:7s;">💖</div>
+  <div class="heart" style="left:90%; animation-duration:9s;">💖</div>
+
+  <!-- Sparkle stars -->
+  <div class="sparkle" style="top:30%; left:10%;">✨</div>
+  <div class="sparkle" style="top:60%; left:80%;">✨</div>
+  <div class="sparkle" style="top:20%; left:50%;">✨</div>
+  <div class="sparkle" style="top:80%; left:30%;">✨</div>
+
+  <!-- YouTube Music Embed -->
+  <div class="music">
+    <iframe width="300" height="170" 
+      src="https://www.youtube.com/embed/6ZUIwj3FgUY" 
+      title="IVE 아이브 'I AM' MV" 
+      frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+      allowfullscreen>
+    </iframe>
+  </div>
+</body>
+</html>
+
