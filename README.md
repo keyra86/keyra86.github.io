@@ -29,7 +29,7 @@ This repository contains the **source code** for my magical personal website, ho
   <img src="keyra.5B.webp" alt="Keyra Template Photo" width="300" style="border-radius:20px;box-shadow:0 0 20px #ffb6c1;">
 </p>
 
-💡 *This is my profile photo template (`keyra.5B.webp`) with magical animated frame (`frame-animated.gif`).  
+💡 *This is my profile photo template (`keyralebaran4.jpg`) with magical animated frame (`frame-animated.gif`).  
 It represents my vibes: elegant, soft, colorful, and full of energy!* 🌸  
 
 ---
